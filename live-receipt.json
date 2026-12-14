@@ -1,0 +1,38 @@
+{
+  "chain": "Solana mainnet",
+  "slot": 479743176,
+  "proof": "https://explorer.solana.com/tx/f3vjFGsV3Kx5sbJ4Rt7FKNjp3omB2Qx2NVhNdcrf9WfdpktFgbtWMBwt9rH9W3KLwajYrAJmHuNN8CLauGftsu8",
+  "mints": {
+    "wrapped_sol": "So11111111111111111111111111111111111111112",
+    "usdc": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+  },
+  "historical_token_changes": [
+    {
+      "wrapped_sol": "0.255275954",
+      "usdc": "-15.211750"
+    },
+    {
+      "wrapped_sol": "2.939667145",
+      "usdc": "-175.124358"
+    }
+  ],
+  "interpretation": "Observed per-owner net token deltas, not confirmed swap legs or accessible proceeds.",
+  "current_balance": "unknown; this smoke test intentionally does not query an owner balance",
+  "wallet_control": "not checked",
+  "market_context": {
+    "not_a_quote": true,
+    "price_source": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_last_updated_at=true",
+    "provider": "CoinGecko",
+    "mark_explanation": "Current reference price applied to absolute historical deltas. Do not sum rows. Not historical proceeds, current holdings or a quote.",
+    "sol_usd": "60.02",
+    "price_updated_unix": 1796901981,
+    "observed_wsol_mark_usd": [
+      "15.32",
+      "176.44"
+    ],
+    "example_pool": "SOL / USDC",
+    "example_pool_reserves_usd": "14468809.7479",
+    "pool_source": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools",
+    "pool_link": "https://www.geckoterminal.com/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+  }
+}
